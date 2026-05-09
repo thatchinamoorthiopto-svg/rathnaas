@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rathnaa's Sweets & Snacks | Eat Healthy Stay Wealthy</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="announcement-bar">
+        <p>🚚 Free Shipping on all orders above ₹999 | 100% Traditional Homemade Goodness</p>
+    </div>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo-wrapper">
+                <img src="logo.png" alt="Rathnaa's Logo" class="site-logo">
+                <div class="logo-text">
+                    <h1>Rathnaa's <span>Sweets & Snacks</span></h1>
+                    <p class="tagline">Eat Healthy Stay Wealthy</p>
+                </div>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart <span id="cartCount"
+                                class="cart-badge">0</span></a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Slider -->
+    <section class="hero-slider">
+        <div class="slider-container">
+            <div class="slide active">
+                <a href="shop.html">
+                    <img src="hero_banner_1.png" alt="Rathnaa's Sweets & Snacks Banner 1">
+                </a>
+            </div>
+            <div class="slide">
+                <a href="shop.html">
+                    <img src="hero_banner_2.png" alt="Rathnaa's Sweets & Snacks Banner 2">
+                </a>
+            </div>
+            <div class="slide">
+                <a href="shop.html">
+                    <img src="hero_banner_3.png" alt="Rathnaa's Sweets & Snacks Banner 3">
+                </a>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <button class="prev-slide"><i class="fas fa-chevron-left"></i></button>
+            <button class="next-slide"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        <div class="slider-dots">
+            <span class="dot active" data-index="0"></span>
+            <span class="dot" data-index="1"></span>
+            <span class="dot" data-index="2"></span>
+        </div>
+    </section>
+
+
+    <!-- Featured Products -->
+    <section id="featured" class="featured">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Best Sellers</h2>
+                <p>Made with love in our home kitchen</p>
+            </div>
+            <div class="products-grid" id="featuredProducts">
+                <!-- Products loaded via JavaScript -->
+            </div>
+            <div class="view-all">
+                <a href="shop.html" class="btn-outline">View All Products <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Shop by Category</h2>
+                <p>Explore our wide range of healthy traditional products</p>
+            </div>
+            <div class="categories-grid">
+                <a href="shop.html?category=kanji_mixes" class="category-card">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Kanji Mixes</h3>
+                    <p>Traditional Porridges</p>
+                </a>
+                <a href="shop.html?category=laddus" class="category-card">
+                    <i class="fas fa-candy-cane"></i>
+                    <h3>Healthy Laddus</h3>
+                    <p>15+ Varieties</p>
+                </a>
+                <a href="shop.html?category=rice_powders" class="category-card">
+                    <i class="fas fa-mortar-pestle"></i>
+                    <h3>Rice Powders</h3>
+                    <p>Medicinal varieties</p>
+                </a>
+                <a href="shop.html?category=malts" class="category-card">
+                    <i class="fas fa-mug-hot"></i>
+                    <h3>Health Malts</h3>
+                    <p>Nutritious drinks</p>
+                </a>
+                <a href="shop.html?category=masalas" class="category-card">
+                    <i class="fas fa-pepper-hot"></i>
+                    <h3>Masala Powders</h3>
+                    <p>Authentic blends</p>
+                </a>
+                <a href="shop.html?category=health_mixes" class="category-card">
+                    <i class="fas fa-seedling"></i>
+                    <h3>Health Mixes</h3>
+                    <p>Complete nutrition</p>
+                </a>
+                <a href="shop.html?category=pongal_mixes" class="category-card">
+                    <i class="fas fa-porridge"></i>
+                    <h3>Pongal Mixes</h3>
+                    <p>Instant Breakfast</p>
+                </a>
+                <a href="shop.html?category=soups" class="category-card">
+                    <i class="fas fa-thermometer"></i>
+                    <h3>Soup Powders</h3>
+                    <p>Medicinal soups</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features / Why Choose Us -->
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose Rathnaa's?</h2>
+                <p>We believe in traditional, healthy, homemade food</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-home"></i></div>
+                    <h3>100% Homemade</h3>
+                    <p>Prepared in our traditional kitchen with love and care</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-ban"></i></div>
+                    <h3>No Preservatives</h3>
+                    <p>Absolutely no artificial preservatives or chemicals</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-sugar"></i></div>
+                    <h3>No Added Sugar</h3>
+                    <p>Naturally sweetened products for diabetics</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-tractor"></i></div>
+                    <h3>Organic Ingredients</h3>
+                    <p>Sourced from certified organic farms</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Customers Say</h2>
+                <p>Loved by families across Tamil Nadu</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-left"></i>
+                    <p>"The Karuppu Kavuni Kanji mix is amazing! My sugar levels have improved. Authentic homemade
+                        taste."</p>
+                    <h4>- Priya S., Madurai</h4>
+                    <div class="rating">★★★★★</div>
+                </div>
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-left"></i>
+                    <p>"My kids love the ABC malt. Healthy and tasty. No artificial colors. Best decision to switch to
+                        Rathnaa's."</p>
+                    <h4>- Karthik R., Chennai</h4>
+                    <div class="rating">★★★★★</div>
+                </div>
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-left"></i>
+                    <p>"The millet laddus are so soft and delicious. Finally a healthy sweet option for my diabetic
+                        father."</p>
+                    <h4>- Meena K., Coimbatore</h4>
+                    <div class="rating">★★★★★</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h3>Rathnaa's Sweets & Snacks</h3>
+                    <p class="tagline">Eat Healthy Stay Wealthy</p>
+                    <p class="footer-address">
+                        <i class="fas fa-map-marker-alt"></i> 20C/7, Sowbackia Nagar,<br>
+                        Near AMS Mahal, Batlagundu – 624202
+                    </p>
+                    <p><i class="fas fa-phone"></i> <a href="tel:6374791801">63747 91801</a></p>
+                    <p><i class="fas fa-envelope"></i> <a
+                            href="mailto:rathnaassnacks@gmail.com">rathnaassnacks@gmail.com</a></p>
+                    <p><i class="fab fa-instagram"></i> <a href="https://instagram.com/rathnaas_snacks"
+                            target="_blank">@rathnaas_snacks</a></p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="cart.html">Cart</a></li>
+                    </ul>
+                </div>
+                <div class="footer-categories">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="shop.html?category=kanji_mixes">Kanji Mixes</a></li>
+                        <li><a href="shop.html?category=laddus">Laddus</a></li>
+                        <li><a href="shop.html?category=health_mixes">Health Mixes</a></li>
+                        <li><a href="shop.html?category=malts">Malts</a></li>
+                        <li><a href="shop.html?category=masalas">Masala Powders</a></li>
+                    </ul>
+                </div>
+                <div class="footer-cert">
+                    <h4>Certifications</h4>
+                    <p><i class="fas fa-check-circle"></i> FSSAI Licensed</p>
+                    <p><strong>FSSAI No:</strong> 12425006000161</p>
+                    <p><i class="fas fa-leaf"></i> 100% Homemade</p>
+                    <p><i class="fas fa-ban"></i> No Preservatives</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Rathnaa's Sweets & Snacks. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="products.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

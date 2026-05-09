@@ -1,0 +1,44 @@
+REQUIRED PRODUCT IMAGES FOR RATHNAA'S SWEETS & SNACKS
+--------------------------------------------------
+Please place the following image files in the 'images/' folder:
+
+0. [DONE] logo.png
+0. [DONE] hero_banner_1/2/3.png
+
+1. [DONE] karuppu_kavuni.jpg
+2. [DONE] kollu_kanji.jpg
+3. [DONE] millet_pongal.jpg
+4. [DONE] millet_idli.jpg
+5. [DONE] pirandai_powder.jpg
+6.  sesame_powder.jpg
+7.  curry_leaf_powder.jpg
+8.  mudakathan.jpg
+9.  abc_malt.jpg
+10. carrot_malt.jpg
+11. beetroot_malt.jpg
+12. red_banana_malt.jpg
+13. dates_powder.jpg
+14. sprouted_health_mix.jpg
+15. mudavattukkal.jpg
+16. black_pepper_mix.jpg
+17. kuzhambu_masala.jpg
+18. mutton_masala.jpg
+19. naatu_kozhi_masala.jpg
+20. thinai_laddu.jpg
+21. peanut_laddu.jpg
+22. pottukadalai_laddu.jpg
+23. white_jowar_laddu.jpg
+24. red_rice_laddu.jpg
+25. mixed_millet_laddu.jpg
+26. green_gram_laddu.jpg
+27. black_gram_rice_laddu.jpg
+28. rava_laddu.jpg
+29. samba_rava_laddu.jpg
+30. samai_laddu.jpg
+31. avarambu_laddu.jpg
+32. pearl_millet_laddu.jpg
+33. ragi_laddu.jpg
+34. panankizhangu_laddu.jpg
+
+Note: Files should be in .jpg or .png format as specified in products.js.
+If an image is missing, the site will show a placeholder.

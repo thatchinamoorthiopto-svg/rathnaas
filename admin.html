@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Management - Rathnaa's Admin</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .admin-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        .image-status {
+            border: 1px solid #ddd;
+            padding: 10px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .image-status img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+        .status-badge {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+        .status-ok { background: #e8f5e9; color: #2e7d32; }
+        .status-missing { background: #ffebee; color: #c62828; }
+        .filename { font-size: 0.8rem; color: #666; word-break: break-all; }
+    </style>
+</head>
+<body style="background: #f8f9fa;">
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo-wrapper">
+                <img src="logo.png" alt="Rathnaa's Logo" class="site-logo">
+                <div class="logo-text">
+                    <h1>Rathnaa's <span>Admin</span></h1>
+                </div>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Back to Site</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container" style="margin-top: 30px;">
+        <div class="section-header">
+            <h2 class="serif">Product Image Management</h2>
+            <p>Upload your product images directly to your <strong>GitHub repository</strong> (main folder) with the exact names listed below.</p>
+        </div>
+
+        <div id="adminGrid" class="admin-grid">
+            <!-- Images will be listed here -->
+        </div>
+    </div>
+
+    <script src="products.js"></script>
+    <script>
+        const grid = document.getElementById('adminGrid');
+        
+        const coreImages = [
+            { name: 'Site Logo', image: 'logo.png' },
+            { name: 'Hero Banner', image: 'hero_banner.png' }
+        ];
+
+        let html = coreImages.map(img => `
+            <div class="image-status" style="border: 2px solid var(--primary-gold);">
+                <img src="images/${img.image}" alt="${img.name}" 
+                     onload="this.nextElementSibling.innerHTML='<span class=\'status-badge status-ok\'>Uploaded</span>'"
+                     onerror="this.src='https://via.placeholder.com/200x150?text=Missing'; this.nextElementSibling.innerHTML='<span class=\'status-badge status-missing\'>Missing</span>'">
+                <div class="status-container"></div>
+                <h4>${img.name} (Core Asset)</h4>
+                <p class="filename">${img.image}</p>
+            </div>
+        `).join('');
+
+        html += products.map(product => `
+            <div class="image-status">
+                <img src="images/${product.image}" alt="${product.name}" 
+                     onload="this.nextElementSibling.innerHTML='<span class=\'status-badge status-ok\'>Uploaded</span>'"
+                     onerror="this.src='https://via.placeholder.com/200x150?text=Missing'; this.nextElementSibling.innerHTML='<span class=\'status-badge status-missing\'>Missing</span>'">
+                <div class="status-container"></div>
+                <h4>${product.name}</h4>
+                <p class="filename">${product.image}</p>
+            </div>
+        `).join('');
+
+        grid.innerHTML = html;
+    </script>
+</body>
+</html>

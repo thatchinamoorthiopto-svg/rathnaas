@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Rathnaa's Sweets & Snacks</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="announcement-bar">
+        <p>🚚 Free Shipping on all orders above ₹999 | 100% Traditional Homemade Goodness</p>
+    </div>
+    <header>
+        <div class="container">
+                <a href="index.html" class="logo-wrapper">
+                    <img src="logo.png" alt="Rathnaa's Logo" class="site-logo">
+                    <div class="logo-text">
+                        <h1>Rathnaa's <span>Sweets & Snacks</span></h1>
+                        <p class="tagline">🏠 Eat Healthy Stay Wealthy</p>
+                    </div>
+                </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html" class="active">Shop</a></li>
+                    <li><a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart <span id="cartCount" class="cart-badge">0</span></a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Products</h1>
+            <p>100% Homemade • No Preservatives • FSSAI Certified</p>
+        </div>
+    </section>
+
+    <section class="shop-section">
+        <div class="container">
+            <div class="shop-layout">
+                <aside class="sidebar">
+                    <div class="sidebar-header">
+                        <h3><i class="fas fa-filter"></i> Categories</h3>
+                    </div>
+                    <ul class="category-list" id="categoryList">
+                        <li><a href="#" data-category="all" class="active-category"><i class="fas fa-th-large"></i> All Products</a></li>
+                        <li><a href="#" data-category="kanji_mixes"><i class="fas fa-utensils"></i> Kanji Mixes</a></li>
+                        <li><a href="#" data-category="pongal_mixes"><i class="fas fa-porridge"></i> Pongal Mixes</a></li>
+                        <li><a href="#" data-category="tiffin_mixes"><i class="fas fa-bread-slice"></i> Tiffin Mixes</a></li>
+                        <li><a href="#" data-category="rice_powders"><i class="fas fa-mortar-pestle"></i> Rice & Idli Powders</a></li>
+                        <li><a href="#" data-category="malts"><i class="fas fa-mug-hot"></i> Malts & Drink Mixes</a></li>
+                        <li><a href="#" data-category="health_mixes"><i class="fas fa-seedling"></i> Health Mixes</a></li>
+                        <li><a href="#" data-category="soups"><i class="fas fa-thermometer"></i> Soup Powders</a></li>
+                        <li><a href="#" data-category="masalas"><i class="fas fa-pepper-hot"></i> Masala Powders</a></li>
+                        <li><a href="#" data-category="laddus"><i class="fas fa-candy-cane"></i> Laddus</a></li>
+                    </ul>
+                    
+                    <div class="sidebar-info">
+                        <h4><i class="fas fa-info-circle"></i> Why Us?</h4>
+                        <p>✓ 100% Homemade</p>
+                        <p>✓ No Preservatives</p>
+                        <p>✓ FSSAI Licensed</p>
+                        <p>✓ Free Shipping on ₹999+</p>
+                        <p>✓ COD Available</p>
+                    </div>
+                </aside>
+                
+                <main class="products-main">
+                    <div class="products-count">
+                        <p>Showing <span id="productCount">0</span> products</p>
+                    </div>
+                    <div class="products-grid" id="productsGrid">
+                        <!-- Products loaded via JavaScript -->
+                    </div>
+                </main>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h3>Rathnaa's Sweets & Snacks</h3>
+                    <p class="tagline">Eat Healthy Stay Wealthy</p>
+                    <p class="footer-address">
+                        <i class="fas fa-map-marker-alt"></i> 20C/7, Sowbackia Nagar,<br>
+                        Near AMS Mahal, Batlagundu – 624202
+                    </p>
+                    <p><i class="fas fa-phone"></i> <a href="tel:6374791801">63747 91801</a></p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:rathnaassnacks@gmail.com">rathnaassnacks@gmail.com</a></p>
+                    <p><i class="fab fa-instagram"></i> <a href="https://instagram.com/rathnaas_snacks" target="_blank">@rathnaas_snacks</a></p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="cart.html">Cart</a></li>
+                    </ul>
+                </div>
+                <div class="footer-cert">
+                    <h4>Certifications</h4>
+                    <p><i class="fas fa-check-circle"></i> FSSAI No: 12425006000161</p>
+                    <p><i class="fas fa-leaf"></i> 100% Homemade</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Rathnaa's Sweets & Snacks. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="products.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
